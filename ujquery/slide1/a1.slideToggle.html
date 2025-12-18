@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<head>
+<script src="/ulib/ujquery.js"></script>
+<script>
+$(document).ready(
+    function(){
+        $("#dv1").click(
+                function(){
+                   // alert(Date());
+                    $("#dv2").slideToggle();
+                }
+        );
+    
+    } 
+);
+</script>
+</head>
+<div id="dv1" style="color: red;">Welcome</div>
+<div id="dv2" style="display: none; color: red;">Thankyou</div>
